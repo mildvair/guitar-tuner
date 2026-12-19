@@ -1,0 +1,9 @@
+{
+  "id": "guitar-tuner",
+  "name": "Гитарный тюнер",
+  "version": "1.0.0",
+  "description": "Хроматический тюнер Капсулы Мини. Нота и центы на экране, точность на кольце. Нужны dsnoopmic, агент Linux ARM64 и сервер Linux AMD64.",
+  "agent": {"command": ["./guitar-tuner"]},
+  "server": {"command": ["./guitar-tuner-server"]},
+  "config": {"rotate_180": true, "swap_dots": false, "fallback_brightness": 30}
+}
